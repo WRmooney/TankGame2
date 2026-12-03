@@ -3,6 +3,7 @@
 [ext_resource type="FontFile" uid="uid://bewdnb8qu0p2v" path="res://addons/Font Pack/PakenhamBl.ttf" id="1_06t4h"]
 [ext_resource type="Script" uid="uid://cbbbkrs3cm0oy" path="res://main_menu.gd" id="1_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://cv5ptu70q6hm3" path="res://TankCoinV1.png" id="3_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://4sy1xpf863ew" path="res://Discord-Symbol-Blurple.png" id="4_0k4wn"]
 [ext_resource type="Script" uid="uid://baaimp0s0htm" path="res://shop_layer.gd" id="4_jix8l"]
 [ext_resource type="ButtonGroup" uid="uid://dbjb750hd0rjq" path="res://ShopAbilityButtons.tres" id="5_nlkkf"]
 [ext_resource type="Texture2D" uid="uid://df4fierxsepyw" path="res://Icons/DashAbilityIcon.png" id="6_qe12f"]
@@ -256,6 +257,24 @@ text = "ABILITIES"
 label_settings = SubResource("LabelSettings_0k4wn")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="DiscordIcon" type="TextureRect" parent="MainMenuLayer" unique_id=528072458]
+custom_minimum_size = Vector2(120, 90)
+custom_maximum_size = Vector2(120, 90)
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 120.0
+offset_bottom = -20.0
+grow_vertical = 0
+texture = ExtResource("4_0k4wn")
+expand_mode = 3
+
+[node name="DiscordLink" type="LinkButton" parent="MainMenuLayer/DiscordIcon" unique_id=1514955536]
+custom_minimum_size = Vector2(120, 90)
+custom_maximum_size = Vector2(120, 90)
+layout_mode = 0
+uri = "https://discord.gg/x8uzpVutT"
 
 [node name="ShopLayer" type="CanvasLayer" parent="." unique_id=1668550021]
 visible = false

@@ -491,7 +491,7 @@ func spawn_golf() -> void:
 	
 	# spawn balls
 	balls_to_spawn = ceil((level_width + level_height) * 1.25)
-	ball_threshold = ceil(balls_to_spawn*0.8)
+	ball_threshold = ceil(balls_to_spawn*0.6)
 	for i in range(balls_to_spawn):
 		var ball_spawn = open_cells.pick_random()
 		var ball_instance = GOLFBALL.instantiate()

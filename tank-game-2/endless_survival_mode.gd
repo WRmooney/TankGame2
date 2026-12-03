@@ -1,10 +1,10 @@
 extends Node2D
 
 
-var level: int = 4
+var level: int = 1
 var lives: int = 3
-var level_width: int = 3
-var level_height: int = 3
+var level_width: int = 2
+var level_height: int = 2
 var score: int = 0
 
 @export var enemies: Array[String] = []
@@ -310,9 +310,9 @@ func boss_transition_end() -> void:
 	
 func level_transition_screen() -> void:
 	# scientists reveal the hi
-	var chance = randi_range(1,3)
+	var chance = randi_range(1,30)
 	print(chance)
-	if chance == 1:
+	if chance == 17:
 		the_cat = true
 		$Hi.get_children().pick_random().visible = true
 		# Do other stuff too
